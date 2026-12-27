@@ -6,10 +6,11 @@
         <item name="colorPrimaryDark">@android:color/transparent</item>
         <item name="colorAccent">@android:color/transparent</item>
 
-        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowBackground">@color/black_background_color</item>
+        <item name="android:statusBarColor">#000000</item>
     </style>
     <style name="Base.OpeningTheme" parent="Base.V21.OpeningTheme">
-        <item name="android:navigationBarColor">@color/light_youtube_primary_color</item>
+        <item name="android:navigationBarColor">#000000</item>
     </style>
     <style name="OpeningTheme" parent="Base.OpeningTheme" />
 
@@ -22,7 +23,7 @@
     </style>
     <style name="Base" parent="Base.V21"/>
 
-    <!-- Light Theme -->
+    <!-- Light Theme (Unchanged) -->
     <style name="Base.V21.LightTheme" parent="Base">
         <item name="colorPrimary">@color/light_youtube_primary_color</item>
         <item name="colorPrimaryDark">@color/light_youtube_primary_color</item>
@@ -46,7 +47,7 @@
     <style name="Base.LightTheme" parent="Base.V21.LightTheme" />
     <style name="LightTheme" parent="Base.LightTheme"/>
 
-    <!-- Dark Theme -->
+    <!-- Dark Theme (Unchanged) -->
     <style name="Base.V21.DarkTheme" parent="Base">
         <item name="colorPrimary">@color/dark_youtube_primary_color</item>
         <item name="colorPrimaryDark">@color/dark_youtube_primary_color</item>
@@ -70,21 +71,41 @@
     <style name="Base.DarkTheme" parent="Base.V21.DarkTheme" />
     <style name="DarkTheme" parent="Base.DarkTheme"/>
 
-    <!-- Black Theme -->
+    <!-- Black Theme (TRUE AMOLED OVERRIDE) -->
     <style name="Base.V21.BlackTheme" parent="DarkTheme">
+        <item name="colorPrimary">@color/black_youtube_primary_color</item>
+        <item name="colorPrimaryDark">@color/black_youtube_dark_color</item>
+        <item name="colorAccent">@color/black_youtube_accent_color</item>
         <item name="android:windowBackground">@color/black_background_color</item>
         <item name="windowBackground">@color/black_background_color</item>
+        <item name="android:colorBackground">@color/black_background_color</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/light_gray</item>
+        <item name="android:textColorHint">#888888</item>
+        <item name="actionColor">@color/white</item>
+        <item name="toolbarSearchColor">@color/white</item>
 
         <item name="separator_color">@color/black_separator_color</item>
         <item name="contrast_background_color">@color/black_contrast_background_color</item>
-
         <item name="card_item_background_color">@color/black_card_item_background_color</item>
         <item name="card_item_contrast_color">@color/black_card_item_contrast_color</item>
         <item name="border_color">@color/black_border_color</item>
         <item name="dashed_border">@drawable/dashed_border_black</item>
+
+        <item name="popupMenuBackground">@drawable/bg_menu_popup</item>
+        <item name="android:popupMenuStyle">@style/AmoledPopupMenu</item>
     </style>
     <style name="Base.BlackTheme" parent="Base.V21.BlackTheme" />
     <style name="BlackTheme" parent="Base.BlackTheme"/>
+
+    <!-- AMOLED Popup Menu Style -->
+    <style name="AmoledPopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_menu_popup</item>
+    </style>
 
     <!-- Dialogs -->
     <style name="LightDialogTheme" parent="Theme.AppCompat.DayNight.Dialog">
@@ -96,11 +117,11 @@
     </style>
 
     <style name="DarkDialogTheme" parent="Theme.AppCompat.DayNight.Dialog">
-        <item name="colorPrimary">@color/dark_youtube_primary_color</item>
-        <item name="colorPrimaryDark">@color/dark_youtube_primary_color</item>
-        <item name="colorAccent">@color/dark_youtube_accent_color</item>
-        <item name="android:windowBackground">@color/dark_dialog_background_color</item>
-        <item name="windowBackground">@color/dark_dialog_background_color</item>
+        <item name="colorPrimary">@color/black_youtube_primary_color</item>
+        <item name="colorPrimaryDark">@color/black_youtube_dark_color</item>
+        <item name="colorAccent">@color/black_youtube_accent_color</item>
+        <item name="android:windowBackground">@color/amoled_pill_surface</item>
+        <item name="windowBackground">@color/amoled_pill_surface</item>
     </style>
 
     <style name="LightDialogMinWidthTheme" parent="Theme.AppCompat.DayNight.Dialog.MinWidth">
@@ -112,11 +133,11 @@
     </style>
 
     <style name="DarkDialogMinWidthTheme" parent="Theme.AppCompat.DayNight.Dialog.MinWidth">
-        <item name="colorPrimary">@color/dark_youtube_primary_color</item>
-        <item name="colorPrimaryDark">@color/dark_youtube_primary_color</item>
-        <item name="colorAccent">@color/dark_youtube_accent_color</item>
-        <item name="android:windowBackground">@color/dark_dialog_background_color</item>
-        <item name="windowBackground">@color/dark_dialog_background_color</item>
+        <item name="colorPrimary">@color/black_youtube_primary_color</item>
+        <item name="colorPrimaryDark">@color/black_youtube_dark_color</item>
+        <item name="colorAccent">@color/black_youtube_accent_color</item>
+        <item name="android:windowBackground">@color/amoled_pill_surface</item>
+        <item name="windowBackground">@color/amoled_pill_surface</item>
     </style>
 
     <!-- Settings -->

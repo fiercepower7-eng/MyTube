@@ -40,14 +40,21 @@
     <color name="dark_card_item_contrast_color">#474747</color>
     <color name="dark_border_color">#33FFFFFF</color>
 
-    <!-- Black Theme -->
+    <!-- Black Theme (TRUE AMOLED OVERRIDE) -->
     <color name="black_background_color">#000000</color>
-    <color name="black_settings_accent_color">@color/dark_settings_accent_color</color>
-    <color name="black_separator_color">#1effffff</color>
-    <color name="black_contrast_background_color">#23454545</color>
-    <color name="black_card_item_background_color">#0F0F0F</color>
-    <color name="black_card_item_contrast_color">#202020</color>
-    <color name="black_border_color">#25FFFFFF</color>
+    <color name="black_settings_accent_color">#FFFFFF</color>
+    <color name="black_separator_color">#262626</color>
+    <color name="black_contrast_background_color">#1F1F1F</color>
+    <color name="black_card_item_background_color">#1F1F1F</color>
+    <color name="black_card_item_contrast_color">#141414</color>
+    <color name="black_border_color">#262626</color>
+
+    <!-- Added for AMOLED styles.xml -->
+    <color name="black_youtube_primary_color">#000000</color>
+    <color name="black_youtube_dark_color">#000000</color>
+    <color name="black_youtube_accent_color">#FFFFFF</color>
+    <color name="light_gray">#AAAAAA</color>
+    <color name="amoled_pill_surface">#1F1F1F</color>
 
     <!-- Miscellaneous -->
     <color name="queue_background_color">@color/dark_queue_background_color</color>
